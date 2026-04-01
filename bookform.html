@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- link for icons -->
+    <link rel="stylesheet" href="./fontawesome-free-6.5.1-web/css/all.css" />
+
+    <!-- link for css -->
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <!-- link for favicon icons -->
+    <link
+      rel="shortcut icon"
+      href="./Favicon/favicon.ico"
+      type="image/x-icon"
+    />
+    <title>Book</title>
+   
+  </head>
+  <body>
+
+ <!-- Book -->
+ <Section class="book">
+    <article style="width: 800px;height: 92vh; padding:10px;" class="booK-center hidden" id="hide">
+      <div class="book-title">
+        <h1>book your trip✈</h1>
+        <div class="underline bookline"></div>
+      </div>
+      <!--connect html with php by post -->
+           <form  action="book.php" method="POST" class="form-section" autocomplete="on">
+        <div>
+                <label for="Name">FulName:</label>
+              <input type="text" name="Name" id="name" required placeholder="enter your full name" class="inputs">
+
+        </div>
+        <div>
+            <label for="email">Email:</label>
+        <input  type="email" name="email" id="email" required placeholder="enter your email" class="inputs">
+        </div>
+        <div>
+                    <label for="phone">Phone:</label>
+        <input type="tel"  id="phone" name="phone"  placeholder="enter your phone number"  class="inputs">
+        </div>
+       <div>
+            <label for="address">Address:</label>
+        <input  type="text" name="address" id="address" required placeholder="enter your address" class="inputs">
+       </div>
+       <div>
+            <label for="Place">Where to:</label>
+        <select name="place" id="place" class="inputs">
+          <option value="Bishoftu"> 
+            Bishoftu
+          </option>
+         
+          <option value="Babogaya">Babogaya</option>
+          <option value="LakeKuriftu ">Lake Kuriftu</option>
+          <option value=" YereMountain">Yere Mountain</option>
+          <option value=" LakeBishoftu ">Lake Bishoftu</option>
+          <option value="BishoftuGuda">Bishoftu Guda</option>
+        </select>
+       </div>
+       <div>
+        
+        <label for="number">Quantity:</label>
+        <input  type="number" name="number" id="number" placeholder="number of guests" class="inputs" required>
+       </div>
+         <div>
+         <label for="date">Time of visitation:</label>
+         <input type="date" name="date" id="date" class="inputs" required>
+         </div>
+      
+         
+          <br>
+          <br>
+          
+          <br>
+           <input style="margin-top:15px; width: 220px;" type="submit" name="send" class="btn submitbtns" value="submit" >
+           
+          <input  style="margin-top:15px; width: 220px;"  type="reset" class="btn clearbtns"  value="clear">
+      
+     
+       </form>  
+         <a href="Home.html" class="back">Back</a>
+    </article>
+ </Section>
+ <!-- eno of Book -->
+ 
+    <!-- link for javaScript -->
+    <script src="./js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+   
+  </body>
+</html>
